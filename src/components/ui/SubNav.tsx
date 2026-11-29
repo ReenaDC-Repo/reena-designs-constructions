@@ -25,8 +25,8 @@ export default function SubNav({ tabs }: { tabs: SubNavTab[] }) {
             aria-current={active ? "page" : undefined}
             className={`montserrat font-700 -mb-px border-b-2 pb-3 text-sm transition-colors ${
               active
-                ? "border-primary text-navy font-800"
-                : "border-transparent text-slate-500 hover:text-primary"
+                ? "border-brand text-navy"
+                : "border-transparent text-slate-500 hover:text-slate-600"
             }`}
           >
             {tab.label}

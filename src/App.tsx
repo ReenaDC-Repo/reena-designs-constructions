@@ -98,7 +98,6 @@ const GALLERIES = [
 export default function App() {
   return (
     <>
-      {/* Full-screen logo animation preloader */}
       <PreLoader />
       {/* Every navigation starts at the top of the new page. */}
       <ScrollToTop />
