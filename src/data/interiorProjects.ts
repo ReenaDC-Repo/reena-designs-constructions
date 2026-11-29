@@ -1,12 +1,12 @@
-import masterBedroom from "@/imports/interior-master-bedroom.jpeg"
-import bedroomBlush from "@/imports/interior-bedroom-blush.jpeg"
-import kitchenGloss from "@/imports/interior-kitchen-gloss.jpeg"
-import kitchenLShaped from "@/imports/interior-kitchen-l-shaped.jpeg"
-import livingTvMarble from "@/imports/interior-living-tv-marble.jpeg"
-import livingTvWalnut from "@/imports/interior-living-tv-walnut.jpeg"
-import poojaRoom from "@/imports/interior-pooja-room.jpeg"
-import livingKitchenWarm from "@/imports/interior-living-kitchen-warm.jpg"
-import livingKitchenWhite from "@/imports/interior-living-kitchen-white.jpg"
+import masterBedroom from "@/imports/interior-master-bedroom.webp"
+import bedroomBlush from "@/imports/interior-bedroom-blush.webp"
+import kitchenGloss from "@/imports/interior-kitchen-gloss.webp"
+import kitchenLShaped from "@/imports/interior-kitchen-l-shaped.webp"
+import livingTvMarble from "@/imports/interior-living-tv-marble.webp"
+import livingTvWalnut from "@/imports/interior-living-tv-walnut.webp"
+import poojaRoom from "@/imports/interior-pooja-room.webp"
+import livingKitchenWarm from "@/imports/interior-living-kitchen-warm.webp"
+import livingKitchenWhite from "@/imports/interior-living-kitchen-white.webp"
 
 export const ROOM_TABS = ["Living Room", "Bedroom", "Kitchen", "Pooja Room"] as const
 export type Room = (typeof ROOM_TABS)[number]

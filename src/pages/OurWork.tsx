@@ -6,12 +6,12 @@ import { routeSeo } from "@/data/routes"
 import PageHeader from "@/components/ui/PageHeader"
 import SectionTitle from "@/components/ui/SectionTitle"
 import { SITE_CONTAINER } from "@/components/layout/constants"
-import pressMics from "@/imports/testimonials-press-mics.jpg"
-import skyline from "@/imports/construction-skyline.jpg"
-import draftTable from "@/imports/about-drafting-table.jpg"
-import headerScene from "@/imports/whats-included-header.jpg"
-import drawingInterior from "@/imports/about-drawing-to-interior.jpg"
-import interiorCover from "@/imports/interior-living-kitchen-white.jpg"
+import pressMics from "@/imports/testimonials-press-mics.webp"
+import skyline from "@/imports/construction-skyline.webp"
+import draftTable from "@/imports/about-drafting-table.webp"
+import headerScene from "@/imports/whats-included-header.webp"
+import drawingInterior from "@/imports/about-drawing-to-interior.webp"
+import interiorCover from "@/imports/interior-living-kitchen-white.webp"
 
 /**
  * The gallery index.

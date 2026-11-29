@@ -2,7 +2,7 @@ import { Link } from "react-router-dom"
 import { ArrowRight } from "lucide-react"
 import { SITE_CONTAINER } from "@/components/layout/constants"
 import SectionTitle from "@/components/ui/SectionTitle"
-import drawingImg from "@/imports/about-drawing-to-interior.jpg"
+import drawingImg from "@/imports/about-drawing-to-interior.webp"
 
 const PILLARS = [
   {

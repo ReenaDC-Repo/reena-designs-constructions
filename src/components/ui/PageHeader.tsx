@@ -1,6 +1,6 @@
 import Breadcrumb from "./Breadcrumb"
 import { SITE_CONTAINER } from "@/components/layout/constants"
-import skyline from "@/imports/construction-skyline.jpg"
+import skyline from "@/imports/construction-skyline.webp"
 
 interface PageHeaderProps {
   title: string

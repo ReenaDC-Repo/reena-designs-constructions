@@ -5,15 +5,15 @@ import PageHeader from "@/components/ui/PageHeader"
 import SectionTitle from "@/components/ui/SectionTitle"
 import RollingRibbon from "@/components/home/RollingRibbon"
 import { SITE_CONTAINER } from "@/components/layout/constants"
-import headerScene from "@/imports/whats-included-header.jpg"
+import headerScene from "@/imports/whats-included-header.webp"
 
-const stock = (id: string) => `/stock/${id}-800x1000.jpg`
+const stock = (id: string) => `/stock/${id}-800x1000.webp`
 
 /** Pricing a build off the drawings — the section's own subject, not a stock
  *  building. Two crops: the desktop band is far wider than the phone one. */
 const QUOTE_PHOTO = "photo-1608303588026-884930af2559"
-const QUOTE_IMG = `/stock/${QUOTE_PHOTO}-1400x900.jpg`
-const QUOTE_IMG_SM = `/stock/${QUOTE_PHOTO}-1400x900.jpg`
+const QUOTE_IMG = `/stock/${QUOTE_PHOTO}-1400x900.webp`
+const QUOTE_IMG_SM = `/stock/${QUOTE_PHOTO}-1400x900.webp`
 
 /**
  * The four heads that carry a structural build's cost.

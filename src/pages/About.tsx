@@ -5,7 +5,7 @@ import PageHeader from "@/components/ui/PageHeader"
 import SectionTitle from "@/components/ui/SectionTitle"
 import { SITE_CONTAINER } from "@/components/layout/constants"
 import CountUp from "@/components/ui/CountUp"
-import draftingTable from "@/imports/about-drafting-table.jpg"
+import draftingTable from "@/imports/about-drafting-table.webp"
 
 /**
  * Team.
@@ -189,7 +189,7 @@ export default function About() {
           }}
         >
           <img
-            src="/stock/photo-1600585154340-be6161a56a0c-1400x900.jpg"
+            src="/stock/photo-1600585154340-be6161a56a0c-1400x900.webp"
             alt="A completed contemporary home at dusk, lit from within"
             width={1400}
             height={900}
@@ -204,7 +204,7 @@ export default function About() {
           <div className="order-2 md:hidden">
             <div className="relative -mx-8 overflow-hidden sm:-mx-9">
               <img
-                src="/stock/photo-1600585154340-be6161a56a0c-1400x900.jpg"
+                src="/stock/photo-1600585154340-be6161a56a0c-1400x900.webp"
                 alt="A completed contemporary home at dusk, lit from within"
                 width={1100}
                 height={720}

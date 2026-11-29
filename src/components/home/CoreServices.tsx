@@ -2,15 +2,15 @@ import { Link } from "react-router-dom"
 import { ArrowUpRight } from "lucide-react"
 import { SITE_CONTAINER } from "@/components/layout/constants"
 import SectionTitle from "@/components/ui/SectionTitle"
-import draftingTable from "@/imports/about-drafting-table.jpg"
-import drawingToInterior from "@/imports/about-drawing-to-interior.jpg"
-import interiorImg from "@/imports/interior-master-bedroom.jpeg"
-import remodelImg from "@/imports/interior-living-tv-walnut.jpeg"
+import draftingTable from "@/imports/about-drafting-table.webp"
+import drawingToInterior from "@/imports/about-drawing-to-interior.webp"
+import interiorImg from "@/imports/interior-master-bedroom.webp"
+import remodelImg from "@/imports/interior-living-tv-walnut.webp"
 
 /* No stock photography: every panel uses the firm's own imagery — the branded
    drafting-table shot, in-house 3D interior renders and the drawing-to-finish
    illustrations used on the About page. */
-const drawingToBuilding = "/about-drawing-to-building.jpg"
+const drawingToBuilding = "/about-drawing-to-building.webp"
 
 const SERVICES = [
   {

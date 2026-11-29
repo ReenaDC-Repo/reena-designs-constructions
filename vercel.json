@@ -6,7 +6,12 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "reenadc.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "reenadc.com"
+        }
+      ],
       "destination": "https://www.reenadc.com/:path*",
       "permanent": true
     },
@@ -18,6 +23,56 @@
     {
       "source": "/our-work/interior",
       "destination": "/our-work/interior/residential",
+      "permanent": true
+    },
+    {
+      "source": "/about-drawing-to-building.jpg",
+      "destination": "/about-drawing-to-building.webp",
+      "permanent": true
+    },
+    {
+      "source": "/hero-poster.jpg",
+      "destination": "/hero-poster.webp",
+      "permanent": true
+    },
+    {
+      "source": "/hero-showreel-poster.jpg",
+      "destination": "/hero-showreel-poster.webp",
+      "permanent": true
+    },
+    {
+      "source": "/stock/photo-1541888946425-d81bb19240f5-1400x900.jpg",
+      "destination": "/stock/photo-1541888946425-d81bb19240f5-1400x900.webp",
+      "permanent": true
+    },
+    {
+      "source": "/stock/photo-1600585154340-be6161a56a0c-1400x900.jpg",
+      "destination": "/stock/photo-1600585154340-be6161a56a0c-1400x900.webp",
+      "permanent": true
+    },
+    {
+      "source": "/stock/photo-1608303588026-884930af2559-1400x900.jpg",
+      "destination": "/stock/photo-1608303588026-884930af2559-1400x900.webp",
+      "permanent": true
+    },
+    {
+      "source": "/stock/photo-1632758821813-eb8248651745-800x1000.jpg",
+      "destination": "/stock/photo-1632758821813-eb8248651745-800x1000.webp",
+      "permanent": true
+    },
+    {
+      "source": "/stock/photo-1704005445445-2747074be8ac-800x1000.jpg",
+      "destination": "/stock/photo-1704005445445-2747074be8ac-800x1000.webp",
+      "permanent": true
+    },
+    {
+      "source": "/stock/photo-1763771420303-0f11ccf613d1-800x1000.jpg",
+      "destination": "/stock/photo-1763771420303-0f11ccf613d1-800x1000.webp",
+      "permanent": true
+    },
+    {
+      "source": "/stock/photo-1785791516517-aae4ca2fcfcb-800x1000.jpg",
+      "destination": "/stock/photo-1785791516517-aae4ca2fcfcb-800x1000.webp",
       "permanent": true
     }
   ],

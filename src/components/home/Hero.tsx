@@ -11,7 +11,7 @@ const PHONE_QUERY = "(max-width: 767px)"
  *  they play it twice at once (backdrop + showreel), often on mobile data. */
 const HERO_SRC = "/hero-showreel.mp4"
 const HERO_SRC_PHONE = "/hero-showreel-mobile.mp4"
-const HERO_POSTER = "/hero-showreel-poster.jpg"
+const HERO_POSTER = "/hero-showreel-poster.webp"
 /** Same clip as an animated image, shown when the device refuses to autoplay
  *  video (Low Power Mode, Data Saver) — those modes do not stop images. */
 const HERO_ANIMATED = "/hero-showreel-anim.webp"
