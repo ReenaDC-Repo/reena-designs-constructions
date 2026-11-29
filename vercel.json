@@ -5,6 +5,12 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "reenadc.com" }],
+      "destination": "https://www.reenadc.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/our-work/projects",
       "destination": "/our-work",
       "permanent": true

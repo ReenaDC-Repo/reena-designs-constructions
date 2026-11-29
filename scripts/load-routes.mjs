@@ -14,6 +14,7 @@ import { createServer } from 'vite'
 
 export async function loadRoutes() {
   const server = await createServer({
+    mode: 'production',
     configFile: new URL('../vite.config.ts', import.meta.url).pathname,
     server: { middlewareMode: true, hmr: false, watch: null },
     appType: 'custom',

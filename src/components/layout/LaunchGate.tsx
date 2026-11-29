@@ -41,6 +41,7 @@ function writeSession(key: string, value: string | null) {
 
 /** The launch instant for this tab: the real one, or a demo override. */
 function resolveTarget(): number {
+  if (typeof window === "undefined") return LAUNCH_AT
   const url = new URL(window.location.href)
   const demo = url.searchParams.get("launch-demo")
   if (demo !== null) {

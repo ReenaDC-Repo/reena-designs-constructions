@@ -54,7 +54,7 @@ const entries = ROUTES.map((route) => {
     .join('')
   return `  <url>
     <loc>${escapeXml(canonicalUrl(route.path))}</loc>
-    <lastmod>${lastModified(route.sources)}</lastmod>
+    <lastmod>${lastModified([...route.sources, 'src/data/routes.ts', 'src/data/siteInfo.ts', 'src/data/seo.ts'])}</lastmod>
     <changefreq>${route.changefreq}</changefreq>
     <priority>${route.priority}</priority>${images}
   </url>`

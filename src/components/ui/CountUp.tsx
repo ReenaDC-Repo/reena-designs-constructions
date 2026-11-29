@@ -24,7 +24,7 @@ export default function CountUp({ value, duration = 1400, className }: CountUpPr
      otherwise a plain year like "2010" would count up and land on "2,010". */
   const grouped = match ? match[1].includes(",") : false
   const format = (n: number) => (grouped ? n.toLocaleString() : String(n))
-  const [display, setDisplay] = useState(target === null ? value : "0")
+  const [display, setDisplay] = useState(target === null ? value : format(target))
   const ref = useRef<HTMLSpanElement>(null)
   const frame = useRef(0)
   /** Set while a count has run on this pass; cleared once fully out of view. */

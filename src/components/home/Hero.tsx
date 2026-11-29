@@ -7,14 +7,14 @@ import useAutoplayVideo from "@/components/ui/useAutoplayVideo"
 
 const PHONE_QUERY = "(max-width: 767px)"
 
-/** Phones get a 720p, silent cut of the showreel (~170 KB against 3.9 MB):
+/** Phones get a smaller, silent cut of the showreel:
  *  they play it twice at once (backdrop + showreel), often on mobile data. */
-const HERO_SRC = "/hero.mp4"
-const HERO_SRC_PHONE = "/hero-mobile.mp4"
-const HERO_POSTER = "/hero-poster.jpg"
+const HERO_SRC = "/hero-showreel.mp4"
+const HERO_SRC_PHONE = "/hero-showreel-mobile.mp4"
+const HERO_POSTER = "/hero-showreel-poster.jpg"
 /** Same clip as an animated image, shown when the device refuses to autoplay
  *  video (Low Power Mode, Data Saver) — those modes do not stop images. */
-const HERO_ANIMATED = "/hero-anim.webp"
+const HERO_ANIMATED = "/hero-showreel-anim.webp"
 
 export default function Hero() {
   // Only phones get the ambient backdrop. False during prerender, so the

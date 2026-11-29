@@ -19,7 +19,7 @@ type RevealProps = {
  */
 export default function Reveal({ children, className, delay = 0 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null)
-  const [visible, setVisible] = useState(false)
+  const [visible, setVisible] = useState(true)
   const [fromAbove, setFromAbove] = useState(false)
 
   useEffect(() => {
